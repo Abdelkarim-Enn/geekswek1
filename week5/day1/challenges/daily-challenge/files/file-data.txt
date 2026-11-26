@@ -1,0 +1,2 @@
+Node.js modules let us organize code into reusable files.
+This file is read by the read-file module in the daily challenge.

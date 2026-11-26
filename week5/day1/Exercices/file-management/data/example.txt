@@ -1,0 +1,1 @@
+This is an example file used by the file-info module.

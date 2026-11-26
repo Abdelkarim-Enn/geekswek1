@@ -1,0 +1,13 @@
+{
+  "name": "faker-app",
+  "version": "1.0.0",
+  "description": "Faker Module Users",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "daily-challenge",
+  "version": "1.0.0",
+  "description": "Daily Challenge: modules, NPM and file operations",
+  "main": "challenge.js",
+  "scripts": {
+    "start": "node challenge.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^4.1.2"
+  }
+}

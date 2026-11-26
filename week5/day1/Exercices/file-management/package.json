@@ -1,0 +1,10 @@
+{
+  "name": "file-management",
+  "version": "1.0.0",
+  "description": "File Management and Path Manipulation",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC"
+}
