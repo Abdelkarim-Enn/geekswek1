@@ -1,0 +1,13 @@
+{
+  "name": "book-api",
+  "version": "1.0.0",
+  "description": "In-memory books CRUD API built with Express and express.Router",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "trivia-quiz",
+  "version": "1.0.0",
+  "description": "Trivia quiz game built with Express and express.Router",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
