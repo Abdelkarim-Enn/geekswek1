@@ -1,0 +1,15 @@
+{
+  "name": "user-login",
+  "version": "1.0.0",
+  "description": "User registration and login API with bcrypt and JWT",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

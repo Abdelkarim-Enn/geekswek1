@@ -1,0 +1,13 @@
+{
+  "name": "book-api",
+  "version": "1.0.0",
+  "description": "Basic CRUD API for books with Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

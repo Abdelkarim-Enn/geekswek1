@@ -1,0 +1,14 @@
+{
+  "name": "crud-api-intermediate",
+  "version": "1.0.0",
+  "description": "Intermediate CRUD API using Express, Axios and JSONPlaceholder",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.8.0",
+    "express": "^4.21.2"
+  }
+}

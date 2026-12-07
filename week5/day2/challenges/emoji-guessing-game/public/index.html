@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emoji Guessing Game</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f6fb;
+        color: #1f2937;
+        margin: 0;
+        padding: 2rem;
+      }
+
+      main {
+        max-width: 640px;
+        margin: 0 auto;
+        background: white;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      }
+
+      h1 {
+        text-align: center;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 1rem;
+      }
+
+      input[type="text"],
+      select {
+        padding: 0.5rem;
+        width: 100%;
+        box-sizing: border-box;
+      }
+
+      #emoji {
+        font-size: 5rem;
+        text-align: center;
+      }
+
+      #options label {
+        margin: 0.4rem 0;
+      }
+
+      button {
+        padding: 0.6rem 1rem;
+        margin: 0.25rem 0.25rem 0.25rem 0;
+        cursor: pointer;
+      }
+
+      #feedback {
+        font-weight: bold;
+      }
+
+      .correct {
+        color: #15803d;
+      }
+
+      .incorrect {
+        color: #b91c1c;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      th,
+      td {
+        text-align: left;
+        padding: 0.4rem;
+        border-bottom: 1px solid #e5e7eb;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Emoji Guessing Game</h1>
+
+      <form id="guess-form">
+        <label>
+          Player name
+          <input id="player" name="player" type="text" value="Player" required />
+        </label>
+
+        <label>
+          Difficulty
+          <select id="difficulty" name="difficulty">
+            <option value="easy">Easy - 4 options, no timer</option>
+            <option value="medium">Medium - 6 options, 20 seconds</option>
+            <option value="hard">Hard - 8 options, 10 seconds</option>
+          </select>
+        </label>
+
+        <div id="emoji">?</div>
+        <p id="timer"></p>
+        <div id="options"></div>
+
+        <button id="submit" type="submit">Submit guess</button>
+      </form>
+
+      <button id="hint" type="button">Show hint</button>
+      <button id="next" type="button" hidden>Next emoji</button>
+      <button id="reset" type="button">New game</button>
+
+      <p id="hint-text"></p>
+      <p id="feedback"></p>
+      <p>Total score: <strong id="score">0</strong></p>
+
+      <h2>Leaderboard</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Player</th>
+            <th>Score</th>
+            <th>Attempts</th>
+          </tr>
+        </thead>
+        <tbody id="leaderboard"></tbody>
+      </table>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

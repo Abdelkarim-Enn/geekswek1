@@ -1,0 +1,14 @@
+{
+  "name": "crud-api",
+  "version": "1.0.0",
+  "description": "Express API backed by JSONPlaceholder through Axios",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.8.0",
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "quiz-game",
+  "version": "1.0.0",
+  "description": "Multiple-choice quiz game with an Express API and a vanilla JS frontend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

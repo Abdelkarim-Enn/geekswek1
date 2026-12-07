@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Express Quiz Game</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="quiz-card">
+      <h1>Express & Node.js Quiz</h1>
+
+      <div class="status">
+        <span id="progress">Question 1 of 1</span>
+        <span>Score: <strong id="score">0</strong></span>
+      </div>
+
+      <form id="quiz-form">
+        <p id="difficulty" class="difficulty"></p>
+        <h2 id="question">Loading questions...</h2>
+        <div id="options"></div>
+        <button id="submit" type="submit" disabled>Submit answer</button>
+      </form>
+
+      <p id="feedback" aria-live="polite"></p>
+      <button id="next" type="button" hidden>Next question</button>
+
+      <section id="results" hidden>
+        <h2>Quiz complete!</h2>
+        <p id="final-score"></p>
+        <button id="restart" type="button">Play again</button>
+      </section>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
