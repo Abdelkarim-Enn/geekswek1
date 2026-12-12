@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3efe8;
+  color: #1f2a2e;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(160deg, #f6f1e8 0%, #e7efe9 100%);
+}
+
+.card {
+  width: min(560px, 100%);
+  background: #ffffff;
+  padding: 40px 36px;
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(31, 42, 46, 0.1);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #5c7a6a;
+}
+
+.title {
+  margin: 0 0 6px;
+  font-size: 32px;
+  color: #1f3a33;
+}
+
+.subtitle {
+  margin: 0 0 28px;
+  color: #5f6f6a;
+  font-size: 15px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.op-select {
+  grid-column: 1 / -1;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #344542;
+}
+
+.field input,
+.field select {
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 1px solid #cfdad5;
+  border-radius: 8px;
+  background: #fbfdfc;
+  color: #1f2a2e;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: #4a8c72;
+  box-shadow: 0 0 0 3px rgba(74, 140, 114, 0.12);
+}
+
+.btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  background: #2f6f5a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background: #265a49;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.error {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  background: #fdecea;
+  color: #a33a2b;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.result {
+  margin-top: 24px;
+  padding: 20px;
+  background: #eef6f2;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.result-label {
+  display: block;
+  font-size: 16px;
+  color: #4f6660;
+  margin-bottom: 6px;
+}
+
+.result-value {
+  display: block;
+  font-size: 40px;
+  font-weight: 700;
+  color: #1f5c47;
+  word-break: break-word;
+}
+
+@media (max-width: 520px) {
+  .card {
+    padding: 28px 20px;
+  }
+  .fields {
+    grid-template-columns: 1fr;
+  }
+  .op-select {
+    grid-column: auto;
+  }
+}
